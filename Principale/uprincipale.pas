@@ -60,6 +60,7 @@ type
     procedure BtnEditerClick(Sender: TObject);
     procedure BtnEffacerPhotoClick(Sender: TObject);
     procedure BtnNouveauClick(Sender: TObject);
+    procedure BtnRechercherClick(Sender: TObject);
     procedure BtnRetourClick(Sender: TObject);
     procedure BtnSupprimerClick(Sender: TObject);
     procedure BtnValiderClick(Sender: TObject);
@@ -108,6 +109,30 @@ begin
    DM.NouveauClent();
   //PageControl1.ActivePage:= TabChild;
   GestionButtonCRUD();
+end;
+
+procedure TFrmPrincipale.BtnRechercherClick(Sender: TObject);
+begin
+  if trim(EdtRechercher.Text) = '' then exit;
+  case BtnRechercher.Tag of
+    0:begin
+       Dm.RechercherClient('concat(raison,RIB,type) like  '+ QuotedStr('*'+EdtRechercher.Text+'*'));
+       BtnRechercher.Caption:='Effacer';
+       BtnRechercher.Tag:= 1 ;
+       exit;
+    end;
+    1:begin
+       DM.AnnulerRechercheClient();
+       BtnRechercher.Caption:='Rechercher';
+       BtnRechercher.Tag:=0;
+
+       exit;
+    end
+  else ;
+  end;
+
+
+
 end;
 
 procedure TFrmPrincipale.BtnRetourClick(Sender: TObject);

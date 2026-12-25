@@ -40,6 +40,8 @@ type
     procedure ClearPohotoClient;
     procedure ClearFieldClient(field: string);
     procedure RevhercherById(ID: Integer);
+    procedure RechercherClient( flitrer : string);
+    procedure AnnulerRechercheClient();
   end;
 
 var
@@ -128,6 +130,18 @@ begin
   ZTblClient.Filter:= 'code_cli = ' + IntToStr(ID) ;
   ZTblClient.Filtered:=True;
   if ZTblClient.IsEmpty  then ZTblClient.Filtered:= false;
+end;
+
+procedure TDM.RechercherClient(flitrer: string);
+begin
+   ZTblClient.Filtered:=false;
+   ZTblClient.Filter := flitrer;
+   ZTblClient.Filtered:=True;
+end;
+
+procedure TDM.AnnulerRechercheClient();
+begin
+   ZTblClient.Filtered:=false;
 end;
 
 end.

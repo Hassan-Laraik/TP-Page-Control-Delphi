@@ -11,7 +11,7 @@
         <WindowIndex Value="-1"/>
         <TopLine Value="-1"/>
         <CursorPos X="-1" Y="-1"/>
-        <UsageCount Value="32"/>
+        <UsageCount Value="33"/>
       </Unit>
       <Unit>
         <Filename Value="Principale/uprincipale.pas"/>
@@ -21,9 +21,9 @@
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="uPrincipale"/>
         <IsVisibleTab Value="True"/>
-        <TopLine Value="113"/>
-        <CursorPos X="64" Y="117"/>
-        <UsageCount Value="32"/>
+        <TopLine Value="114"/>
+        <CursorPos X="45" Y="116"/>
+        <UsageCount Value="33"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -35,9 +35,9 @@
         <ResourceBaseClass Value="DataModule"/>
         <UnitName Value="uDM"/>
         <EditorIndex Value="1"/>
-        <TopLine Value="54"/>
-        <CursorPos X="48" Y="63"/>
-        <UsageCount Value="32"/>
+        <TopLine Value="125"/>
+        <CursorPos X="35" Y="143"/>
+        <UsageCount Value="33"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -55,34 +55,6 @@
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
-      <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="27" Column="15" TopLine="11"/>
-      </Position>
-      <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="190" Column="19" TopLine="186"/>
-      </Position>
-      <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="189" Column="19" TopLine="185"/>
-      </Position>
-      <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="188" Column="19" TopLine="184"/>
-      </Position>
-      <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="187" Column="19" TopLine="183"/>
-      </Position>
-      <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="186" Column="19" TopLine="182"/>
-      </Position>
-      <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="185" Column="19" TopLine="181"/>
-      </Position>
       <Position>
         <Filename Value="Principale/uprincipale.pas"/>
         <Caret Line="191" Column="19" TopLine="187"/>
@@ -174,6 +146,34 @@
       <Position>
         <Filename Value="Principale/uprincipale.pas"/>
         <Caret Line="116" Column="46" TopLine="113"/>
+      </Position>
+      <Position>
+        <Filename Value="DataModule/udm.pas"/>
+        <Caret Line="43" Column="49" TopLine="34"/>
+      </Position>
+      <Position>
+        <Filename Value="DataModule/udm.pas"/>
+        <Caret Line="42" Column="12" TopLine="27"/>
+      </Position>
+      <Position>
+        <Filename Value="DataModule/udm.pas"/>
+        <Caret Line="127" Column="3" TopLine="103"/>
+      </Position>
+      <Position>
+        <Filename Value="DataModule/udm.pas"/>
+        <Caret Line="43" Column="49" TopLine="27"/>
+      </Position>
+      <Position>
+        <Filename Value="Principale/uprincipale.pas"/>
+        <Caret Line="124" Column="22" TopLine="119"/>
+      </Position>
+      <Position>
+        <Filename Value="Principale/uprincipale.pas"/>
+        <Caret Line="118" Column="94" TopLine="114"/>
+      </Position>
+      <Position>
+        <Filename Value="DataModule/udm.pas"/>
+        <Caret Line="44" Column="40" TopLine="35"/>
       </Position>
     </JumpHistory>
     <RunParams>

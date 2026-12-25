@@ -20,13 +20,13 @@ object FrmPrincipale: TFrmPrincipale
     Height = 439
     Top = 41
     Width = 778
-    ActivePage = TabChild
+    ActivePage = TabParent
     Align = alClient
     BorderSpacing.Left = 10
     BorderSpacing.Top = 5
     BorderSpacing.Right = 10
     BorderSpacing.Bottom = 5
-    TabIndex = 1
+    TabIndex = 0
     TabOrder = 0
     object TabParent: TTabSheet
       Caption = 'TabParent'
@@ -69,6 +69,7 @@ object FrmPrincipale: TFrmPrincipale
           BorderSpacing.Bottom = 2
           Caption = 'Rechercher'
           TabOrder = 1
+          OnClick = BtnRechercherClick
         end
         object BtnSupprimer: TButton
           Left = 445
