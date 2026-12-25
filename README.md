@@ -53,12 +53,25 @@ TP-PageControle-Delphi-Lazarus/
 
 *La structure exacte dépend des unités et des composants créés dans Lazarus.*
 
-## Ecran Principale
- <img width="1027" height="564" alt="image" src="https://github.com/user-attachments/assets/1d6c6850-b376-454c-a8bb-0183ad21d944" />Voici une proposition de fichier `README.md` pour votre mini-projet pédagogique **TP-PageControle-Delphi-Lazarus**, à publier sur GitHub.
+## Ecran Principale  : TabParent : Espace de consultation
+ <img width="1027" height="564" alt="image" src="https://github.com/user-attachments/assets/1d6c6850-b376-454c-a8bb-0183ad21d944" />
+ Voici une proposition de fichier `README.md` pour votre mini-projet pédagogique **TP-PageControle-Delphi-Lazarus**, à publier sur GitHub.
+  
+## Description Ecran Principale
+Cet espace constitue l'interface principale de l'application. Il affiche la liste des clients sous forme de tableau et permet d'effectuer des recherches, de supprimer des enregistrements et de sélectionner un client pour consulter sa fiche détaillée.
 
-## Ecran Secondaire
+TabChild : Espace de gestion
+## Ecran Secondaire  : TabChild : Espace de gestion
 <img width="1027" height="564" alt="image" src="https://github.com/user-attachments/assets/0f8ad39a-9a90-4e03-9839-543000091992" />
+ 
+ ## Description Ecran Secondaire
+ Cet espace présente un formulaire détaillé permettant de consulter, créer et modifier les informations d'un client. Il intègre également les fonctionnalités de gestion de la   photographie associée au client.
 
+## Communication entre les deux espaces
+La navigation entre les deux espaces est assurée par les boutons Suivant et Retour.
+Lors du passage de TabParent vers TabChild, les informations de l'enregistrement sélectionné sont transmises au formulaire.
+Après validation des opérations, l'utilisateur peut retourner à TabParent pour consulter la liste actualisée des clients.
+Cette organisation permet de séparer les opérations de consultation et de gestion tout en proposant une interface utilisateur simple et structurée.
 
 ## Installation et exécution
 
