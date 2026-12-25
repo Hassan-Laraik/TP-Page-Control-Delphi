@@ -1,0 +1,562 @@
+object FrmPrincipale: TFrmPrincipale
+  Left = 174
+  Height = 521
+  Top = 167
+  Width = 1024
+  BorderStyle = bsDialog
+  Caption = 'FrmPrincipale'
+  ClientHeight = 521
+  ClientWidth = 1024
+  Color = clWhite
+  DesignTimePPI = 69
+  PopupMode = pmAuto
+  Position = poScreenCenter
+  LCLVersion = '4.9.0.0'
+  WindowState = wsMaximized
+  OnCreate = FormCreate
+  OnShow = FormShow
+  object PageControl1: TPageControl
+    Left = 10
+    Height = 439
+    Top = 41
+    Width = 778
+    ActivePage = TabChild
+    Align = alClient
+    BorderSpacing.Left = 10
+    BorderSpacing.Top = 5
+    BorderSpacing.Right = 10
+    BorderSpacing.Bottom = 5
+    TabIndex = 1
+    TabOrder = 0
+    object TabParent: TTabSheet
+      Caption = 'TabParent'
+      ClientHeight = 412
+      ClientWidth = 768
+      OnShow = TabParentShow
+      object Panel3: TPanel
+        Left = 0
+        Height = 36
+        Top = 0
+        Width = 768
+        Align = alTop
+        BevelOuter = bvNone
+        Caption = 'Panel3'
+        ClientHeight = 36
+        ClientWidth = 768
+        ParentBackground = False
+        TabOrder = 0
+        object EdtRechercher: TEdit
+          Left = 2
+          Height = 32
+          Top = 2
+          Width = 359
+          Align = alLeft
+          BorderSpacing.Left = 2
+          BorderSpacing.Top = 2
+          BorderSpacing.Right = 2
+          BorderSpacing.Bottom = 2
+          TabOrder = 0
+        end
+        object BtnRechercher: TButton
+          Left = 363
+          Height = 32
+          Top = 2
+          Width = 80
+          Align = alLeft
+          BorderSpacing.Left = 2
+          BorderSpacing.Top = 2
+          BorderSpacing.Right = 2
+          BorderSpacing.Bottom = 2
+          Caption = 'Rechercher'
+          TabOrder = 1
+        end
+        object BtnSupprimer: TButton
+          Left = 445
+          Height = 32
+          Top = 2
+          Width = 80
+          Align = alLeft
+          BorderSpacing.Left = 2
+          BorderSpacing.Top = 2
+          BorderSpacing.Right = 2
+          BorderSpacing.Bottom = 2
+          Caption = 'Supprimer'
+          TabOrder = 2
+          OnClick = BtnSupprimerClick
+        end
+      end
+      object DBGrid1: TDBGrid
+        Left = 0
+        Height = 376
+        Top = 36
+        Width = 768
+        Align = alClient
+        AutoFillColumns = True
+        Color = clWindow
+        Columns = <        
+          item
+            Title.Caption = 'raison'
+            Width = 93
+            FieldName = 'raison'
+          end        
+          item
+            Title.Caption = 'siege'
+            Width = 93
+            FieldName = 'siege'
+          end        
+          item
+            Title.Caption = 'RIB'
+            Width = 93
+            FieldName = 'RIB'
+          end        
+          item
+            Title.Caption = 'FAX'
+            Width = 93
+            FieldName = 'FAX'
+          end        
+          item
+            Title.Caption = 'telephone'
+            Width = 93
+            FieldName = 'telephone'
+          end        
+          item
+            Title.Caption = 'insctit'
+            Width = 93
+            FieldName = 'insctit'
+          end        
+          item
+            Title.Caption = 'type'
+            Width = 93
+            FieldName = 'type'
+          end        
+          item
+            Title.Caption = 'photo'
+            Width = 93
+            FieldName = 'photo'
+          end>
+        DataSource = DM.DSClient
+        ReadOnly = True
+        Scrollbars = ssVertical
+        TabOrder = 1
+        TitleStyle = tsNative
+        OnDblClick = DBGrid1DblClick
+      end
+    end
+    object TabChild: TTabSheet
+      Caption = 'TabChild'
+      ClientHeight = 412
+      ClientWidth = 768
+      OnContextPopup = TabChildContextPopup
+      OnShow = TabChildShow
+      object Label1: TLabel
+        Left = 80
+        Height = 13
+        Top = 32
+        Width = 56
+        Caption = 'Code Client '
+      end
+      object Label2: TLabel
+        Left = 80
+        Height = 13
+        Top = 70
+        Width = 68
+        Caption = 'Raison Sociale'
+      end
+      object DBEdit2: TDBEdit
+        Left = 146
+        Height = 30
+        Top = 62
+        Width = 598
+        DataField = 'raison'
+        DataSource = DM.DSClient
+        MaxLength = 40
+        TabOrder = 0
+        OnChange = DBEdit2Change
+      end
+      object Label3: TLabel
+        Left = 80
+        Height = 13
+        Top = 104
+        Width = 27
+        Caption = 'Siege'
+      end
+      object DBEdit3: TDBEdit
+        Left = 146
+        Height = 30
+        Top = 96
+        Width = 598
+        DataField = 'siege'
+        DataSource = DM.DSClient
+        MaxLength = 200
+        TabOrder = 1
+        OnChange = DBEdit2Change
+      end
+      object Label4: TLabel
+        Left = 80
+        Height = 13
+        Top = 144
+        Width = 17
+        Caption = 'RIB'
+      end
+      object DBEdit4: TDBEdit
+        Left = 146
+        Height = 30
+        Top = 136
+        Width = 222
+        DataField = 'RIB'
+        DataSource = DM.DSClient
+        MaxLength = 14
+        TabOrder = 2
+        OnChange = DBEdit2Change
+      end
+      object Label5: TLabel
+        Left = 80
+        Height = 13
+        Top = 184
+        Width = 15
+        Caption = 'Fax'
+      end
+      object DBEdit5: TDBEdit
+        Left = 146
+        Height = 30
+        Top = 176
+        Width = 222
+        DataField = 'FAX'
+        DataSource = DM.DSClient
+        MaxLength = 10
+        TabOrder = 3
+        OnChange = DBEdit2Change
+      end
+      object DBDateEdit1: TDBDateEdit
+        Left = 140
+        Height = 30
+        Top = 266
+        Width = 242
+        CalendarDisplaySettings = [dsShowHeadings, dsShowDayNames]
+        DateOrder = doNone
+        ButtonWidth = 17
+        NumGlyphs = 1
+        MaxLength = 0
+        TabOrder = 5
+        Text = '15/08/2026'
+        OnChange = DBEdit2Change
+        DataField = 'insctit'
+        DataSource = DM.DSClient
+      end
+      object Label8: TLabel
+        Left = 80
+        Height = 13
+        Top = 272
+        Width = 41
+        Caption = 'Inscri Le '
+      end
+      object Label9: TLabel
+        Left = 80
+        Height = 13
+        Top = 312
+        Width = 77
+        Caption = 'Gategorie Client'
+      end
+      object DBComboBox1: TDBComboBox
+        Left = 148
+        Height = 30
+        Top = 307
+        Width = 234
+        DataField = 'type'
+        DataSource = DM.DSClient
+        ItemHeight = 0
+        Items.Strings = (
+          'SARL'
+          'SARLAU'
+          'SA '
+          'SAS'
+          'SNC'
+          'SCS'
+          'SCA'
+          'SP'
+          'Entreprise Individuelle'
+          'Auto-entrepreneur'
+          'Société Civile (SCI, SCP)'
+          'GIE'
+          'Coopérative'
+          'Succursale'
+          'Filiale'
+        )
+        MaxLength = 0
+        TabOrder = 6
+        OnChange = DBEdit2Change
+      end
+      object Label10: TLabel
+        Left = 72
+        Height = 13
+        Top = 232
+        Width = 50
+        Caption = 'Telephone'
+      end
+      object DBEdit7: TDBEdit
+        Left = 138
+        Height = 30
+        Top = 224
+        Width = 222
+        DataField = 'telephone'
+        DataSource = DM.DSClient
+        MaxLength = 10
+        TabOrder = 4
+        OnChange = DBEdit2Change
+      end
+      object DBEdit1: TDBText
+        Left = 146
+        Height = 28
+        Top = 24
+        Width = 300
+        Alignment = taCenter
+        AutoSize = False
+        Color = clNavy
+        DataField = 'code_cli'
+        DataSource = DM.DSClient
+        Font.Color = clWhite
+        Font.Height = -12
+        Font.Name = 'Sans'
+        Font.Style = [fsBold]
+        Layout = tlCenter
+        ParentColor = False
+        ParentFont = False
+        Transparent = False
+      end
+      object Panel5: TPanel
+        Left = 67
+        Height = 36
+        Top = 368
+        Width = 581
+        Caption = 'Panel5'
+        ClientHeight = 36
+        ClientWidth = 581
+        ParentBackground = False
+        TabOrder = 7
+        object BtnAnnuler: TButton
+          Left = 460
+          Height = 34
+          Top = 1
+          Width = 120
+          Align = alRight
+          Caption = 'Annuler'
+          TabOrder = 0
+          OnClick = BtnAnnulerClick
+        end
+        object BtnValider: TButton
+          Left = 340
+          Height = 34
+          Top = 1
+          Width = 120
+          Align = alRight
+          Caption = 'Valider'
+          TabOrder = 1
+          OnClick = BtnValiderClick
+        end
+        object BtnNouveau: TButton
+          Left = 3
+          Height = 30
+          Top = 3
+          Width = 80
+          Align = alLeft
+          BorderSpacing.Left = 2
+          BorderSpacing.Top = 2
+          BorderSpacing.Right = 2
+          BorderSpacing.Bottom = 2
+          Caption = 'Nouveau'
+          TabOrder = 2
+          OnClick = BtnNouveauClick
+        end
+        object BtnEditer: TButton
+          Left = 85
+          Height = 30
+          Top = 3
+          Width = 80
+          Align = alLeft
+          BorderSpacing.Left = 2
+          BorderSpacing.Top = 2
+          BorderSpacing.Right = 2
+          BorderSpacing.Bottom = 2
+          Caption = 'Editer'
+          TabOrder = 3
+          Visible = False
+          OnClick = BtnEditerClick
+        end
+        object EdtRechercheAny: TEdit
+          Left = 167
+          Height = 34
+          Top = 1
+          Width = 173
+          Align = alClient
+          Alignment = taCenter
+          Font.Color = clMaroon
+          Font.Height = -12
+          Font.Name = 'Sans'
+          Font.Style = [fsBold]
+          ParentFont = False
+          TabOrder = 4
+          OnChange = EdtRechercheAnyChange
+          OnKeyPress = EdtRechercheAnyKeyPress
+        end
+      end
+    end
+  end
+  object Panel1: TPanel
+    Left = 0
+    Height = 36
+    Top = 0
+    Width = 1024
+    Align = alTop
+    BevelOuter = bvNone
+    Caption = 'Centre De Gestion Des Clients'
+    Color = clNavy
+    Font.Color = clWhite
+    Font.Height = -15
+    Font.Name = 'Sans'
+    Font.Style = [fsBold]
+    ParentBackground = False
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 1
+  end
+  object Panel2: TPanel
+    Left = 0
+    Height = 36
+    Top = 485
+    Width = 1024
+    Align = alBottom
+    BevelOuter = bvNone
+    ClientHeight = 36
+    ClientWidth = 1024
+    ParentBackground = False
+    TabOrder = 2
+    object DBNavigator1: TDBNavigator
+      Left = 2
+      Height = 32
+      Top = 2
+      Width = 230
+      Align = alLeft
+      BevelOuter = bvNone
+      BorderSpacing.Left = 2
+      BorderSpacing.Top = 2
+      BorderSpacing.Right = 2
+      BorderSpacing.Bottom = 2
+      ChildSizing.EnlargeHorizontal = crsScaleChilds
+      ChildSizing.EnlargeVertical = crsScaleChilds
+      ChildSizing.ShrinkHorizontal = crsScaleChilds
+      ChildSizing.ShrinkVertical = crsScaleChilds
+      ChildSizing.Layout = cclLeftToRightThenTopToBottom
+      ChildSizing.ControlsPerLine = 100
+      ClientHeight = 32
+      ClientWidth = 230
+      DataSource = DM.DSClient
+      Options = []
+      TabOrder = 0
+      VisibleButtons = [nbFirst, nbPrior, nbNext, nbLast]
+    end
+    object BtnRetour: TButton
+      Left = 799
+      Height = 36
+      Top = 0
+      Width = 225
+      Align = alRight
+      Caption = 'Retour'
+      TabOrder = 1
+      OnClick = BtnRetourClick
+    end
+  end
+  object Panel4: TPanel
+    Left = 798
+    Height = 439
+    Top = 41
+    Width = 216
+    Align = alRight
+    BorderSpacing.Left = 10
+    BorderSpacing.Top = 5
+    BorderSpacing.Right = 10
+    BorderSpacing.Bottom = 5
+    BevelColor = clNavy
+    BevelOuter = bvSpace
+    ClientHeight = 439
+    ClientWidth = 216
+    ParentBackground = False
+    TabOrder = 3
+    object Button2: TButton
+      Left = -344
+      Height = 18
+      Top = 104
+      Width = 54
+      Caption = 'Button2'
+      TabOrder = 0
+    end
+    object BtnEffacerPhoto: TButton
+      Left = 11
+      Height = 28
+      Top = 200
+      Width = 194
+      Align = alTop
+      BorderSpacing.Left = 10
+      BorderSpacing.Top = 5
+      BorderSpacing.Right = 10
+      BorderSpacing.Bottom = 5
+      Caption = 'Effacer Photo'
+      TabOrder = 1
+      OnClick = BtnEffacerPhotoClick
+    end
+    object BtnAddPhoto: TButton
+      Left = 11
+      Height = 30
+      Top = 165
+      Width = 194
+      Align = alTop
+      BorderSpacing.Left = 10
+      BorderSpacing.Top = 5
+      BorderSpacing.Right = 10
+      BorderSpacing.Bottom = 5
+      Caption = 'Ajouter Photo'
+      TabOrder = 2
+      OnClick = BtnAddPhotoClick
+    end
+    object Panel6: TPanel
+      Left = 1
+      Height = 159
+      Top = 1
+      Width = 214
+      Align = alTop
+      BevelOuter = bvNone
+      Caption = 'Photo'
+      ClientHeight = 159
+      ClientWidth = 214
+      Color = clGray
+      Font.Color = clWhite
+      Font.Height = -12
+      Font.Name = 'Sans'
+      Font.Style = [fsBold]
+      ParentBackground = False
+      ParentColor = False
+      ParentFont = False
+      TabOrder = 3
+      object Photo: TDBImage
+        Left = 2
+        Height = 155
+        Top = 2
+        Width = 210
+        Align = alClient
+        BorderSpacing.Left = 2
+        BorderSpacing.Top = 2
+        BorderSpacing.Right = 2
+        BorderSpacing.Bottom = 2
+        DataField = 'photo'
+        DataSource = DM.DSClient
+        Stretch = True
+        Transparent = True
+      end
+    end
+  end
+  object OpenPictureDialog1: TOpenPictureDialog
+    Filter = '*.png;*.xpm;*.bmp;*.cur;*.ico;*.icns;*.jpeg;*.jpg;*.jpe;*.jfif;*.tif;*.tiff;*.gif;*.pbm;*.pgm;*.ppm|*.png;*.xpm;*.bmp;*.cur;*.ico;*.icns;*.jpeg;*.jpg;*.jpe;*.jfif;*.tif;*.tiff;*.gif;*.pbm;*.pgm;*.ppm|PNG Files (*.png)|*.png'
+    InitialDir = './images'
+    Left = 667
+    Top = 183
+  end
+end

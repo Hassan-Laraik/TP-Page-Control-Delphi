@@ -1,0 +1,99 @@
+object DM: TDM
+  OldCreateOrder = False
+  Height = 365
+  HorizontalOffset = 298
+  VerticalOffset = 235
+  Width = 515
+  PPI = 69
+  object ZNX: TZConnection
+    ControlsCodePage = cCP_UTF8
+    Properties.Strings = (
+      'RawStringEncoding=DB_CP'
+    )
+    Connected = True
+    DisableSavepoints = False
+    HostName = 'localhost'
+    Port = 0
+    Database = 'tsdi2026'
+    User = 'root'
+    Password = '12345'
+    Protocol = 'mysql'
+    Left = 48
+    Top = 12
+  end
+  object ZTblClient: TZTable
+    Connection = ZNX
+    Active = True
+    TableName = 'clients'
+    Left = 49
+    Top = 64
+    object ZTblClientcode_cli: TZIntegerField
+      FieldKind = fkData
+      FieldName = 'code_cli'
+      Index = 0
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      Required = True
+    end
+    object ZTblClientraison: TZRawStringField
+      FieldKind = fkData
+      FieldName = 'raison'
+      Index = 1
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      Required = True
+      Size = 40
+    end
+    object ZTblClientsiege: TZRawStringField
+      FieldKind = fkData
+      FieldName = 'siege'
+      Index = 2
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      Size = 200
+    end
+    object ZTblClientRIB: TZRawStringField
+      FieldKind = fkData
+      FieldName = 'RIB'
+      Index = 3
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      Size = 14
+    end
+    object ZTblClientFAX: TZRawStringField
+      FieldKind = fkData
+      FieldName = 'FAX'
+      Index = 4
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      Size = 10
+    end
+    object ZTblClienttelephone: TZRawStringField
+      FieldKind = fkData
+      FieldName = 'telephone'
+      Index = 5
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      Size = 10
+    end
+    object ZTblClientphoto: TZBlobField
+      FieldKind = fkData
+      FieldName = 'photo'
+      Index = 6
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      OnGetText = ZTblClientphotoGetText
+    end
+    object ZTblClientinsctit: TZDateField
+      FieldKind = fkData
+      FieldName = 'insctit'
+      Index = 7
+      ProviderFlags = [pfInUpdate, pfInWhere]
+    end
+    object ZTblClienttype: TZRawStringField
+      FieldKind = fkData
+      FieldName = 'type'
+      Index = 8
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      Size = 120
+    end
+  end
+  object DSClient: TDataSource
+    DataSet = ZTblClient
+    Left = 49
+    Top = 144
+  end
+end
