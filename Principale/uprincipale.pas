@@ -218,6 +218,22 @@ begin
 
    //if  DM.isBrowzeClient() then  Photo.Picture.Clear;
 
+      //si  etat = dsbrowze => charger photo sur le composant dbimage + mettre en mode  edit sortie
+   if DM.isBrowzeClient() then
+   begin
+      DM.EditerClient();
+      Photo.Picture.Clear;
+      GestionButtonCRUD();
+     exit;
+   end;
+   //si etat  = dsedit,dsinsert    => charger photo sur le composant dbimage sortie
+   if DM.IsEditORINsertClient() then
+   begin
+     Photo.Picture.Clear;
+     GestionButtonCRUD();
+     exit;
+   end;
+
 end;
 
 procedure TFrmPrincipale.BtnAnnulerClick(Sender: TObject);
@@ -298,6 +314,10 @@ begin
   BtnEditer.Enabled:=  Not DM.IsEditORINsertClient();
   BtnAnnuler.Enabled:=  DM.IsEditORINsertClient();
   BtnValider.Enabled:= DM.IsEditORINsertClient();
+  if DM.IsEditClient() then FrmPrincipale.Caption:= 'En Mode Modification';
+  if DM.IsInsertClient() then FrmPrincipale.Caption:= 'En Mode Insertion';
+  if DM.isBrowzeClient() then FrmPrincipale.Caption:= 'En Mode Exposition';
+
 end;
 
 

@@ -49,16 +49,22 @@ object FrmPrincipale: TFrmPrincipale
           Left = 2
           Height = 32
           Top = 2
-          Width = 359
+          Width = 590
           Align = alLeft
+          Alignment = taCenter
           BorderSpacing.Left = 2
           BorderSpacing.Top = 2
           BorderSpacing.Right = 2
           BorderSpacing.Bottom = 2
+          Font.Color = clNavy
+          Font.Height = -12
+          Font.Name = 'Sans'
+          Font.Style = [fsBold]
+          ParentFont = False
           TabOrder = 0
         end
         object BtnRechercher: TButton
-          Left = 363
+          Left = 594
           Height = 32
           Top = 2
           Width = 80
@@ -72,7 +78,7 @@ object FrmPrincipale: TFrmPrincipale
           OnClick = BtnRechercherClick
         end
         object BtnSupprimer: TButton
-          Left = 445
+          Left = 676
           Height = 32
           Top = 2
           Width = 80
@@ -150,14 +156,14 @@ object FrmPrincipale: TFrmPrincipale
       OnContextPopup = TabChildContextPopup
       OnShow = TabChildShow
       object Label1: TLabel
-        Left = 80
+        Left = 48
         Height = 13
         Top = 32
         Width = 56
         Caption = 'Code Client '
       end
       object Label2: TLabel
-        Left = 80
+        Left = 48
         Height = 13
         Top = 70
         Width = 68
@@ -175,7 +181,7 @@ object FrmPrincipale: TFrmPrincipale
         OnChange = DBEdit2Change
       end
       object Label3: TLabel
-        Left = 80
+        Left = 48
         Height = 13
         Top = 104
         Width = 27
@@ -193,7 +199,7 @@ object FrmPrincipale: TFrmPrincipale
         OnChange = DBEdit2Change
       end
       object Label4: TLabel
-        Left = 80
+        Left = 48
         Height = 13
         Top = 144
         Width = 17
@@ -211,7 +217,7 @@ object FrmPrincipale: TFrmPrincipale
         OnChange = DBEdit2Change
       end
       object Label5: TLabel
-        Left = 80
+        Left = 48
         Height = 13
         Top = 184
         Width = 15
@@ -229,7 +235,7 @@ object FrmPrincipale: TFrmPrincipale
         OnChange = DBEdit2Change
       end
       object DBDateEdit1: TDBDateEdit
-        Left = 140
+        Left = 146
         Height = 30
         Top = 266
         Width = 242
@@ -245,23 +251,23 @@ object FrmPrincipale: TFrmPrincipale
         DataSource = DM.DSClient
       end
       object Label8: TLabel
-        Left = 80
+        Left = 48
         Height = 13
         Top = 272
         Width = 41
         Caption = 'Inscri Le '
       end
       object Label9: TLabel
-        Left = 80
+        Left = 48
         Height = 13
         Top = 312
         Width = 77
         Caption = 'Gategorie Client'
       end
       object DBComboBox1: TDBComboBox
-        Left = 148
+        Left = 146
         Height = 30
-        Top = 307
+        Top = 305
         Width = 234
         DataField = 'type'
         DataSource = DM.DSClient
@@ -288,14 +294,14 @@ object FrmPrincipale: TFrmPrincipale
         OnChange = DBEdit2Change
       end
       object Label10: TLabel
-        Left = 72
+        Left = 48
         Height = 13
         Top = 232
         Width = 50
         Caption = 'Telephone'
       end
       object DBEdit7: TDBEdit
-        Left = 138
+        Left = 146
         Height = 30
         Top = 224
         Width = 222
@@ -309,7 +315,7 @@ object FrmPrincipale: TFrmPrincipale
         Left = 146
         Height = 28
         Top = 24
-        Width = 300
+        Width = 222
         Alignment = taCenter
         AutoSize = False
         Color = clNavy
@@ -325,17 +331,20 @@ object FrmPrincipale: TFrmPrincipale
         Transparent = False
       end
       object Panel5: TPanel
-        Left = 67
+        Left = 48
         Height = 36
         Top = 368
-        Width = 581
+        Width = 696
+        BevelColor = clNavy
+        BevelOuter = bvSpace
         Caption = 'Panel5'
         ClientHeight = 36
-        ClientWidth = 581
+        ClientWidth = 696
         ParentBackground = False
+        ParentColor = False
         TabOrder = 7
         object BtnAnnuler: TButton
-          Left = 460
+          Left = 575
           Height = 34
           Top = 1
           Width = 120
@@ -345,7 +354,7 @@ object FrmPrincipale: TFrmPrincipale
           OnClick = BtnAnnulerClick
         end
         object BtnValider: TButton
-          Left = 340
+          Left = 455
           Height = 34
           Top = 1
           Width = 120
@@ -387,7 +396,7 @@ object FrmPrincipale: TFrmPrincipale
           Left = 167
           Height = 34
           Top = 1
-          Width = 173
+          Width = 288
           Align = alClient
           Alignment = taCenter
           Font.Color = clMaroon

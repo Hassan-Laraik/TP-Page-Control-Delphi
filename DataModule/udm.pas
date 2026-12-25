@@ -37,6 +37,7 @@ type
     function IsEditORINsertClient():Boolean;
     function  isBrowzeClient() :  Boolean;
     function IsInsertClient():Boolean;
+    function IsEditClient():Boolean;
     procedure ClearPohotoClient;
     procedure ClearFieldClient(field: string);
     procedure RevhercherById(ID: Integer);
@@ -111,6 +112,11 @@ begin
   
   result := (ZTblClient.State in [dsInsert]);
  // if Result then ZTblClient.Edit;
+end;
+
+function TDM.IsEditClient(): Boolean;
+begin
+   result := (ZTblClient.State in [dsEdit]);
 end;
 
 procedure TDM.ClearPohotoClient;
