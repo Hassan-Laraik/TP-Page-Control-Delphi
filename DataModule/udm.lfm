@@ -23,7 +23,6 @@ object DM: TDM
   end
   object ZTblClient: TZTable
     Connection = ZNX
-    Active = True
     TableName = 'clients'
     Left = 49
     Top = 64

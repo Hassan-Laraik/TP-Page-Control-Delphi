@@ -1,12 +1,12 @@
 object FrmPrincipale: TFrmPrincipale
-  Left = 174
-  Height = 521
-  Top = 167
-  Width = 1024
+  Left = 0
+  Height = 708
+  Top = 23
+  Width = 1366
   BorderStyle = bsDialog
   Caption = 'FrmPrincipale'
-  ClientHeight = 521
-  ClientWidth = 1024
+  ClientHeight = 708
+  ClientWidth = 1366
   Color = clWhite
   DesignTimePPI = 69
   PopupMode = pmAuto
@@ -17,9 +17,9 @@ object FrmPrincipale: TFrmPrincipale
   OnShow = FormShow
   object PageControl1: TPageControl
     Left = 10
-    Height = 439
+    Height = 626
     Top = 41
-    Width = 778
+    Width = 1120
     ActivePage = TabParent
     Align = alClient
     BorderSpacing.Left = 10
@@ -30,19 +30,19 @@ object FrmPrincipale: TFrmPrincipale
     TabOrder = 0
     object TabParent: TTabSheet
       Caption = 'TabParent'
-      ClientHeight = 412
-      ClientWidth = 768
+      ClientHeight = 599
+      ClientWidth = 1110
       OnShow = TabParentShow
       object Panel3: TPanel
         Left = 0
         Height = 36
         Top = 0
-        Width = 768
+        Width = 1110
         Align = alTop
         BevelOuter = bvNone
         Caption = 'Panel3'
         ClientHeight = 36
-        ClientWidth = 768
+        ClientWidth = 1110
         ParentBackground = False
         TabOrder = 0
         object EdtRechercher: TEdit
@@ -94,51 +94,51 @@ object FrmPrincipale: TFrmPrincipale
       end
       object DBGrid1: TDBGrid
         Left = 0
-        Height = 376
+        Height = 563
         Top = 36
-        Width = 768
+        Width = 1110
         Align = alClient
         AutoFillColumns = True
         Color = clWindow
         Columns = <        
           item
             Title.Caption = 'raison'
-            Width = 93
+            Width = 136
             FieldName = 'raison'
           end        
           item
             Title.Caption = 'siege'
-            Width = 93
+            Width = 136
             FieldName = 'siege'
           end        
           item
             Title.Caption = 'RIB'
-            Width = 93
+            Width = 136
             FieldName = 'RIB'
           end        
           item
             Title.Caption = 'FAX'
-            Width = 93
+            Width = 136
             FieldName = 'FAX'
           end        
           item
             Title.Caption = 'telephone'
-            Width = 93
+            Width = 136
             FieldName = 'telephone'
           end        
           item
             Title.Caption = 'insctit'
-            Width = 93
+            Width = 136
             FieldName = 'insctit'
           end        
           item
             Title.Caption = 'type'
-            Width = 93
+            Width = 135
             FieldName = 'type'
           end        
           item
             Title.Caption = 'photo'
-            Width = 93
+            Width = 135
             FieldName = 'photo'
           end>
         DataSource = DM.DSClient
@@ -151,8 +151,8 @@ object FrmPrincipale: TFrmPrincipale
     end
     object TabChild: TTabSheet
       Caption = 'TabChild'
-      ClientHeight = 412
-      ClientWidth = 768
+      ClientHeight = 599
+      ClientWidth = 1110
       OnContextPopup = TabChildContextPopup
       OnShow = TabChildShow
       object Label1: TLabel
@@ -415,7 +415,7 @@ object FrmPrincipale: TFrmPrincipale
     Left = 0
     Height = 36
     Top = 0
-    Width = 1024
+    Width = 1366
     Align = alTop
     BevelOuter = bvNone
     Caption = 'Centre De Gestion Des Clients'
@@ -432,12 +432,12 @@ object FrmPrincipale: TFrmPrincipale
   object Panel2: TPanel
     Left = 0
     Height = 36
-    Top = 485
-    Width = 1024
+    Top = 672
+    Width = 1366
     Align = alBottom
     BevelOuter = bvNone
     ClientHeight = 36
-    ClientWidth = 1024
+    ClientWidth = 1366
     ParentBackground = False
     TabOrder = 2
     object DBNavigator1: TDBNavigator
@@ -465,7 +465,7 @@ object FrmPrincipale: TFrmPrincipale
       VisibleButtons = [nbFirst, nbPrior, nbNext, nbLast]
     end
     object BtnRetour: TButton
-      Left = 799
+      Left = 1141
       Height = 36
       Top = 0
       Width = 225
@@ -476,8 +476,8 @@ object FrmPrincipale: TFrmPrincipale
     end
   end
   object Panel4: TPanel
-    Left = 798
-    Height = 439
+    Left = 1140
+    Height = 626
     Top = 41
     Width = 216
     Align = alRight
@@ -487,7 +487,7 @@ object FrmPrincipale: TFrmPrincipale
     BorderSpacing.Bottom = 5
     BevelColor = clNavy
     BevelOuter = bvSpace
-    ClientHeight = 439
+    ClientHeight = 626
     ClientWidth = 216
     ParentBackground = False
     TabOrder = 3

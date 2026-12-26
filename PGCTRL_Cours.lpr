@@ -10,7 +10,7 @@ uses
   athreads,
   {$ENDIF}
   Interfaces, // this includes the LCL widgetset
-  Forms, zcomponent, uPrincipale, uDM;
+  Forms, tachartlazaruspkg, zcomponent, uPrincipale, uDM, uBoard;
 
 {$R *.res}
 
@@ -22,6 +22,7 @@ begin
   {$POP}
   Application.Initialize;
   Application.CreateForm(TDM, DM);
+  Application.CreateForm(TForm1, Form1);
   Application.CreateForm(TFrmPrincipale, FrmPrincipale);
   Application.Run;
 end.

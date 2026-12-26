@@ -11,7 +11,7 @@
         <WindowIndex Value="-1"/>
         <TopLine Value="-1"/>
         <CursorPos X="-1" Y="-1"/>
-        <UsageCount Value="33"/>
+        <UsageCount Value="41"/>
       </Unit>
       <Unit>
         <Filename Value="Principale/uprincipale.pas"/>
@@ -20,10 +20,10 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="uPrincipale"/>
-        <IsVisibleTab Value="True"/>
         <TopLine Value="99"/>
         <CursorPos X="4" Y="102"/>
-        <UsageCount Value="33"/>
+        <ComponentState Value="2"/>
+        <UsageCount Value="41"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -34,10 +34,9 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="DataModule"/>
         <UnitName Value="uDM"/>
-        <EditorIndex Value="1"/>
-        <TopLine Value="109"/>
-        <CursorPos X="51" Y="118"/>
-        <UsageCount Value="33"/>
+        <EditorIndex Value="4"/>
+        <CursorPos X="9"/>
+        <UsageCount Value="41"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -51,129 +50,176 @@
         <WindowIndex Value="-1"/>
         <TopLine Value="70"/>
         <CursorPos X="39" Y="83"/>
-        <UsageCount Value="19"/>
+        <UsageCount Value="18"/>
+      </Unit>
+      <Unit>
+        <Filename Value="Boadr/uboard.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="Form1"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="uBoard"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="184"/>
+        <CursorPos Y="212"/>
+        <UsageCount Value="28"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../../../../FPCLazarus/lazarus/components/tachart/tatextelements.pas"/>
+        <UnitName Value="TATextElements"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="20" Y="11"/>
+        <UsageCount Value="12"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../../../../FPCLazarus/lazarus/components/tachart/taseries.pas"/>
+        <UnitName Value="TASeries"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="110"/>
+        <CursorPos X="14" Y="124"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../../../../FPCLazarus/lazarus/components/tachart/tacustomseries.pas"/>
+        <UnitName Value="TACustomSeries"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="222"/>
+        <CursorPos X="14" Y="232"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../../../../FPCLazarus/lazarus/components/tachart/tachartutils.pas"/>
+        <UnitName Value="TAChartUtils"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="87"/>
+        <CursorPos X="20" Y="103"/>
+        <UsageCount Value="12"/>
+        <Loaded Value="True"/>
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="251" Column="32" TopLine="232"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="163" Column="28" TopLine="147"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="252" Column="32" TopLine="233"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="10" Column="49" TopLine="58"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="251" Column="32" TopLine="232"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="163" Column="38" TopLine="147"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="252" Column="32" TopLine="233"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="145" Column="3" TopLine="124"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="251" Column="32" TopLine="232"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="135" Column="17" TopLine="124"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="252" Column="32" TopLine="233"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="190" Column="6" TopLine="171"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="251" Column="32" TopLine="232"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="12" Column="15"/>
       </Position>
       <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="82" Column="12" TopLine="77"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="10" Column="36"/>
       </Position>
       <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="99" Column="12" TopLine="94"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="169" Column="62" TopLine="158"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="251" Column="32" TopLine="232"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="168" Column="62" TopLine="157"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="250" Column="32" TopLine="231"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="150" Column="50" TopLine="143"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="251" Column="32" TopLine="232"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="79" Column="14" TopLine="75"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="258" Column="36" TopLine="232"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="39" Column="15" TopLine="24"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="252" Column="39" TopLine="232"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="201" Column="50" TopLine="193"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="116" Column="46" TopLine="113"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="181" Column="37" TopLine="167"/>
       </Position>
       <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="43" Column="49" TopLine="34"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="185" Column="40" TopLine="169"/>
       </Position>
       <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="42" Column="12" TopLine="27"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="186" Column="40" TopLine="183"/>
       </Position>
       <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="127" Column="3" TopLine="103"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="217" Column="46" TopLine="201"/>
       </Position>
       <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="43" Column="49" TopLine="27"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="213" Column="9" TopLine="201"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="124" Column="22" TopLine="119"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="217" Column="46" TopLine="201"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="118" Column="94" TopLine="114"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="222" Column="44" TopLine="206"/>
       </Position>
       <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="44" Column="40" TopLine="35"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="282" Column="5" TopLine="251"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="116" Column="45" TopLine="114"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="237" TopLine="221"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="208" TopLine="206"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="247" Column="26" TopLine="245"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="232" TopLine="230"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="262" Column="79" TopLine="248"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="216" Column="36" TopLine="210"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="263" Column="80" TopLine="249"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="120" Column="32" TopLine="113"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="267" Column="6" TopLine="246"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="81" Column="21" TopLine="59"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="183" Column="27" TopLine="172"/>
       </Position>
       <Position>
-        <Filename Value="DataModule/udm.pas"/>
-        <Caret Line="40" Column="20" TopLine="37"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="174" Column="2" TopLine="174"/>
       </Position>
       <Position>
-        <Filename Value="Principale/uprincipale.pas"/>
-        <Caret Line="73" Column="20" TopLine="51"/>
+        <Filename Value="Boadr/uboard.pas"/>
+        <Caret Line="189" Column="59" TopLine="141"/>
       </Position>
     </JumpHistory>
     <RunParams>
