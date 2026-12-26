@@ -170,9 +170,7 @@ begin
 end;
 
 procedure TForm1.ChargerStatistiques;
-var
 
-  I: Integer;
 begin
 
   ZQuery1.Close;
