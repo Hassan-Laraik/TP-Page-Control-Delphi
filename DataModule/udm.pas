@@ -31,7 +31,7 @@ type
   public
     procedure NouveauClent();
     procedure EditerClient();
-    procedure SupprimerClient();
+    function SupprimerClient: boolean;
     procedure AnnulerClient();
     procedure ValiderClient();
     function IsEditORINsertClient():Boolean;
@@ -78,9 +78,12 @@ begin
   ZTblClient.Edit;
 end;
 
-procedure TDM.SupprimerClient();
+Function TDM.SupprimerClient():boolean;
 begin
+  result := false;
+  if ZTblClient.IsEmpty then exit  ;
   ZTblClient.Delete;
+  Result := True;
 end;
 
 procedure TDM.AnnulerClient();
