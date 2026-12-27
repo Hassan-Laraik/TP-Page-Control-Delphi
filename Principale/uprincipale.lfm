@@ -501,7 +501,7 @@ object FrmPrincipale: TFrmPrincipale
     end
     object BtnEffacerPhoto: TButton
       Left = 11
-      Height = 33
+      Height = 34
       Top = 206
       Width = 194
       Align = alTop
