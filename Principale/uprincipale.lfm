@@ -49,7 +49,7 @@ object FrmPrincipale: TFrmPrincipale
           Left = 2
           Height = 32
           Top = 2
-          Width = 590
+          Width = 550
           Align = alLeft
           Alignment = taCenter
           BorderSpacing.Left = 2
@@ -64,7 +64,7 @@ object FrmPrincipale: TFrmPrincipale
           TabOrder = 0
         end
         object BtnRechercher: TButton
-          Left = 594
+          Left = 554
           Height = 32
           Top = 2
           Width = 80
@@ -78,7 +78,7 @@ object FrmPrincipale: TFrmPrincipale
           OnClick = BtnRechercherClick
         end
         object BtnSupprimer: TButton
-          Left = 676
+          Left = 636
           Height = 32
           Top = 2
           Width = 80
