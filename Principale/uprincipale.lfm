@@ -501,8 +501,8 @@ object FrmPrincipale: TFrmPrincipale
     end
     object BtnEffacerPhoto: TButton
       Left = 11
-      Height = 28
-      Top = 200
+      Height = 33
+      Top = 206
       Width = 194
       Align = alTop
       BorderSpacing.Left = 10
@@ -515,7 +515,7 @@ object FrmPrincipale: TFrmPrincipale
     end
     object BtnAddPhoto: TButton
       Left = 11
-      Height = 30
+      Height = 36
       Top = 165
       Width = 194
       Align = alTop
