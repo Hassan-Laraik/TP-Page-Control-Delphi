@@ -1,35 +1,35 @@
-object Form1: TForm1
-  Left = 0
-  Height = 708
-  Top = 23
-  Width = 1366
-  Caption = 'Form1'
-  ClientHeight = 708
-  ClientWidth = 1366
+object FrmBiard: TFrmBiard
+  Left = 153
+  Height = 477
+  Top = 171
+  Width = 1021
+  Caption = 'FrmBiard'
+  ClientHeight = 477
+  ClientWidth = 1021
   DesignTimePPI = 69
   LCLVersion = '4.9.0.0'
   object Panel1: TPanel
     Left = 0
     Height = 36
     Top = 0
-    Width = 1366
+    Width = 1021
     Align = alTop
     Caption = 'Panel1'
     TabOrder = 0
   end
   object Panel2: TPanel
     Left = 0
-    Height = 672
+    Height = 441
     Top = 36
     Width = 122
     Align = alLeft
     Caption = 'Panel2'
-    ClientHeight = 672
+    ClientHeight = 441
     ClientWidth = 122
     TabOrder = 1
     object FileListBox1: TFileListBox
       Left = 1
-      Height = 670
+      Height = 439
       Top = 1
       Width = 120
       Align = alClient
@@ -41,7 +41,7 @@ object Form1: TForm1
   end
   object ShellListView1: TShellListView
     Left = 122
-    Height = 672
+    Height = 441
     Top = 36
     Width = 254
     Align = alLeft
@@ -95,12 +95,12 @@ object Form1: TForm1
   end
   object Panel3: TPanel
     Left = 376
-    Height = 672
+    Height = 441
     Top = 36
     Width = 122
     Align = alLeft
     Caption = 'Panel3'
-    ClientHeight = 672
+    ClientHeight = 441
     ClientWidth = 122
     TabOrder = 4
     object Image1: TImage

@@ -155,8 +155,8 @@ end;
 
 procedure TFrmPrincipale.BtnValiderClick(Sender: TObject);
 begin
-  DM.ValiderClient();
-   //PageControl1.ActivePage:= TabParent;
+  //validation client
+   DM.ValiderClient();
    GestionButtonCRUD();
 end;
 

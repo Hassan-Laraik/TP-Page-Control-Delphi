@@ -11,9 +11,9 @@ uses
 
 type
 
-  { TForm1 }
+  { TFrmBiard }
 
-  TForm1 = class(TForm)
+  TFrmBiard = class(TForm)
     Button1: TButton;
     Button2: TButton;
     Button3: TButton;
@@ -45,15 +45,15 @@ type
   end;
 
 var
-  Form1: TForm1;
+  FrmBiard: TFrmBiard;
 
 implementation
     uses uDM ;
 {$R *.lfm}
 
-{ TForm1 }
+{ TFrmBiard }
 
-procedure TForm1.Button1Click(Sender: TObject);
+procedure TFrmBiard.Button1Click(Sender: TObject);
 begin
  //FileListBox1.Directory
   ShellListView1.Mask := '*.jpg;*.jpeg;*.png;*.bmp;';
@@ -63,24 +63,24 @@ begin
 
 end;
 
-procedure TForm1.Button2Click(Sender: TObject);
+procedure TFrmBiard.Button2Click(Sender: TObject);
 begin
      FileListBox1.Directory := IncludeTrailingPathDelimiter(ExtractFilePath(ParamStr(0))+'images');
 end;
 
-procedure TForm1.Button3Click(Sender: TObject);
+procedure TFrmBiard.Button3Click(Sender: TObject);
 begin
      ConfigurerChart  ;
    AfficherStagiairesParFiliere;
 end;
 
-procedure TForm1.Button4Click(Sender: TObject);
+procedure TFrmBiard.Button4Click(Sender: TObject);
 begin
   ConfigurerChart;
   ChargerStatistiques;
 end;
 
-procedure TForm1.FileListBox1Click(Sender: TObject);
+procedure TFrmBiard.FileListBox1Click(Sender: TObject);
 var
   CheminImage : string;
 begin
@@ -92,7 +92,7 @@ end;
 
 
 
-procedure TForm1.ShellListView1SelectItem(Sender: TObject; Item: TListItem;Selected: Boolean);
+procedure TFrmBiard.ShellListView1SelectItem(Sender: TObject; Item: TListItem;Selected: Boolean);
 var
   CheminImage : string;
 begin
@@ -101,7 +101,7 @@ begin
       Image1.Picture.LoadFromFile(CheminImage);
 end;
 
-procedure TForm1.AfficherStagiairesParFiliere;
+procedure TFrmBiard.AfficherStagiairesParFiliere;
 begin
   ZQuery1.Close;
 
@@ -132,7 +132,7 @@ begin
  // Chart1.Legend.Visible := False;
 end;
 
-procedure TForm1.ConfigurerChart;
+procedure TFrmBiard.ConfigurerChart;
 begin
   // Titre du graphique
   Chart1.Title.Text.Text :=
@@ -170,7 +170,7 @@ begin
   BarSeries1.BarWidthPercent := 80;
 end;
 
-procedure TForm1.ChargerStatistiques;
+procedure TFrmBiard.ChargerStatistiques;
 
 begin
 
