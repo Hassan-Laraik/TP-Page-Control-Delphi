@@ -22,8 +22,8 @@ begin
   {$POP}
   Application.Initialize;
   Application.CreateForm(TDM, DM);
-  Application.CreateForm(TForm1, Form1);
   Application.CreateForm(TFrmPrincipale, FrmPrincipale);
+  Application.CreateForm(TForm1, Form1);
   Application.Run;
 end.
 

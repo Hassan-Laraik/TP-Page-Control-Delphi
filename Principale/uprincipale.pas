@@ -150,7 +150,7 @@ end;
 
 procedure TFrmPrincipale.BtnSupprimerClick(Sender: TObject);
 begin
-  DM.SupprimerClient();
+  if Not DM.SupprimerClient() then ShowMessage('Table Client Vides') else  ShowMessage('Supression Client Effecuée');
 end;
 
 procedure TFrmPrincipale.BtnValiderClick(Sender: TObject);

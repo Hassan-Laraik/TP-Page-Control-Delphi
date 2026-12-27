@@ -11,7 +11,7 @@
         <WindowIndex Value="-1"/>
         <TopLine Value="-1"/>
         <CursorPos X="-1" Y="-1"/>
-        <UsageCount Value="41"/>
+        <UsageCount Value="42"/>
       </Unit>
       <Unit>
         <Filename Value="Principale/uprincipale.pas"/>
@@ -20,9 +20,9 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="uPrincipale"/>
-        <TopLine Value="99"/>
-        <CursorPos X="4" Y="102"/>
-        <UsageCount Value="41"/>
+        <TopLine Value="151"/>
+        <CursorPos X="115" Y="153"/>
+        <UsageCount Value="42"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -33,9 +33,11 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="DataModule"/>
         <UnitName Value="uDM"/>
+        <IsVisibleTab Value="True"/>
         <EditorIndex Value="4"/>
-        <CursorPos X="9"/>
-        <UsageCount Value="41"/>
+        <TopLine Value="80"/>
+        <CursorPos X="17" Y="86"/>
+        <UsageCount Value="42"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -46,12 +48,11 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="uBoard"/>
-        <IsVisibleTab Value="True"/>
         <EditorIndex Value="1"/>
         <TopLine Value="181"/>
         <CursorPos Y="213"/>
         <ComponentState Value="2"/>
-        <UsageCount Value="28"/>
+        <UsageCount Value="29"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -72,7 +73,7 @@
         <UnitName Value="TATextElements"/>
         <EditorIndex Value="2"/>
         <CursorPos X="20" Y="11"/>
-        <UsageCount Value="12"/>
+        <UsageCount Value="13"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -97,31 +98,11 @@
         <EditorIndex Value="3"/>
         <TopLine Value="87"/>
         <CursorPos X="20" Y="103"/>
-        <UsageCount Value="12"/>
+        <UsageCount Value="13"/>
         <Loaded Value="True"/>
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
-      <Position>
-        <Filename Value="Boadr/uboard.pas"/>
-        <Caret Line="10" Column="36"/>
-      </Position>
-      <Position>
-        <Filename Value="Boadr/uboard.pas"/>
-        <Caret Line="169" Column="62" TopLine="158"/>
-      </Position>
-      <Position>
-        <Filename Value="Boadr/uboard.pas"/>
-        <Caret Line="168" Column="62" TopLine="157"/>
-      </Position>
-      <Position>
-        <Filename Value="Boadr/uboard.pas"/>
-        <Caret Line="150" Column="50" TopLine="143"/>
-      </Position>
-      <Position>
-        <Filename Value="Boadr/uboard.pas"/>
-        <Caret Line="79" Column="14" TopLine="75"/>
-      </Position>
       <Position>
         <Filename Value="Boadr/uboard.pas"/>
         <Caret Line="39" Column="15" TopLine="24"/>
@@ -221,6 +202,26 @@
       <Position>
         <Filename Value="Boadr/uboard.pas"/>
         <Caret Line="208" TopLine="176"/>
+      </Position>
+      <Position>
+        <Filename Value="Principale/uprincipale.pas"/>
+        <Caret Line="102" Column="4" TopLine="99"/>
+      </Position>
+      <Position>
+        <Filename Value="Principale/uprincipale.pas"/>
+        <Caret Line="153" Column="25" TopLine="151"/>
+      </Position>
+      <Position>
+        <Filename Value="DataModule/udm.pas"/>
+        <Caret Line="34" Column="15" TopLine="19"/>
+      </Position>
+      <Position>
+        <Filename Value="DataModule/udm.pas"/>
+        <Caret Line="81" Column="39" TopLine="80"/>
+      </Position>
+      <Position>
+        <Filename Value="DataModule/udm.pas"/>
+        <Caret Line="34" Column="14" TopLine="19"/>
       </Position>
     </JumpHistory>
     <RunParams>
