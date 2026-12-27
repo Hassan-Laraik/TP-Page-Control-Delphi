@@ -1,35 +1,35 @@
 object Form1: TForm1
-  Left = 153
-  Height = 477
-  Top = 171
-  Width = 1021
+  Left = 0
+  Height = 708
+  Top = 23
+  Width = 1366
   Caption = 'Form1'
-  ClientHeight = 477
-  ClientWidth = 1021
+  ClientHeight = 708
+  ClientWidth = 1366
   DesignTimePPI = 69
   LCLVersion = '4.9.0.0'
   object Panel1: TPanel
     Left = 0
     Height = 36
     Top = 0
-    Width = 1021
+    Width = 1366
     Align = alTop
     Caption = 'Panel1'
     TabOrder = 0
   end
   object Panel2: TPanel
     Left = 0
-    Height = 441
+    Height = 672
     Top = 36
     Width = 122
     Align = alLeft
     Caption = 'Panel2'
-    ClientHeight = 441
+    ClientHeight = 672
     ClientWidth = 122
     TabOrder = 1
     object FileListBox1: TFileListBox
       Left = 1
-      Height = 439
+      Height = 670
       Top = 1
       Width = 120
       Align = alClient
@@ -39,51 +39,25 @@ object Form1: TForm1
       OnClick = FileListBox1Click
     end
   end
-  object Button1: TButton
-    Left = 392
-    Height = 36
-    Top = 144
-    Width = 114
-    Caption = 'ShellListView1'
-    TabOrder = 2
-    OnClick = Button1Click
-  end
   object ShellListView1: TShellListView
     Left = 122
-    Height = 441
+    Height = 672
     Top = 36
     Width = 254
     Align = alLeft
     Color = clDefault
     LargeImagesWidth = 20
     ScrollBars = ssNone
-    TabOrder = 3
+    TabOrder = 2
     ViewStyle = vsList
     ObjectTypes = [otFolders, otNonFolders, otHidden]
     OnSelectItem = ShellListView1SelectItem
   end
-  object Image1: TImage
-    Left = 392
-    Height = 56
-    Top = 40
-    Width = 104
-    Proportional = True
-    Stretch = True
-  end
-  object Button2: TButton
-    Left = 392
-    Height = 36
-    Top = 104
-    Width = 113
-    Caption = 'FileListBox1'
-    TabOrder = 4
-    OnClick = Button2Click
-  end
   object Chart1: TChart
-    Left = 183
+    Left = 616
     Height = 441
-    Top = 36
-    Width = 838
+    Top = 56
+    Width = 574
     AxisList = <    
       item
         Grid.Style = psClear
@@ -110,7 +84,6 @@ object Form1: TForm1
     Title.Text.Strings = (
       'TAChart'
     )
-    Align = alRight
     object BarSeries1: TBarSeries
       AxisIndexX = 0
       AxisIndexY = 0
@@ -120,23 +93,65 @@ object Form1: TForm1
       Marks.Style = smsLegend
     end
   end
-  object Button3: TButton
-    Left = 392
-    Height = 26
-    Top = 184
-    Width = 75
-    Caption = 'Button3'
-    TabOrder = 6
-    OnClick = Button3Click
-  end
-  object Button4: TButton
-    Left = 393
-    Height = 26
-    Top = 214
-    Width = 74
-    Caption = 'Button4'
-    TabOrder = 7
-    OnClick = Button4Click
+  object Panel3: TPanel
+    Left = 376
+    Height = 672
+    Top = 36
+    Width = 122
+    Align = alLeft
+    Caption = 'Panel3'
+    ClientHeight = 672
+    ClientWidth = 122
+    TabOrder = 4
+    object Image1: TImage
+      Left = 1
+      Height = 56
+      Top = 1
+      Width = 120
+      Align = alTop
+      Proportional = True
+      Stretch = True
+    end
+    object Button2: TButton
+      Left = 1
+      Height = 36
+      Top = 57
+      Width = 120
+      Align = alTop
+      Caption = 'FileListBox1'
+      TabOrder = 0
+      OnClick = Button2Click
+    end
+    object Button1: TButton
+      Left = 1
+      Height = 36
+      Top = 93
+      Width = 120
+      Align = alTop
+      Caption = 'ShellListView1'
+      TabOrder = 1
+      OnClick = Button1Click
+    end
+    object Button3: TButton
+      Left = 1
+      Height = 26
+      Top = 129
+      Width = 120
+      Align = alTop
+      Caption = 'Button3'
+      TabOrder = 2
+      OnClick = Button3Click
+    end
+    object Button4: TButton
+      Left = 1
+      Height = 26
+      Top = 155
+      Width = 120
+      Align = alTop
+      Caption = 'Button4'
+      TabOrder = 3
+      OnClick = Button4Click
+    end
   end
   object ZQuery1: TZQuery
     Connection = DM.ZNX

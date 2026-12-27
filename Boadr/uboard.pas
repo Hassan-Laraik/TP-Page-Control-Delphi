@@ -24,6 +24,7 @@ type
     Image1: TImage;
     Panel1: TPanel;
     Panel2: TPanel;
+    Panel3: TPanel;
     ShellListView1: TShellListView;
     ZQuery1: TZQuery;
     procedure Button1Click(Sender: TObject);
