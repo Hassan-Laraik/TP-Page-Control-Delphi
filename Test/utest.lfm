@@ -1,9 +1,0 @@
-object Form1: TForm1
-  Left = 615
-  Height = 240
-  Top = 166
-  Width = 320
-  Caption = 'Form1'
-  DesignTimePPI = 69
-  LCLVersion = '4.9.0.0'
-end

@@ -23,7 +23,7 @@ begin
   Application.Initialize;
   Application.CreateForm(TDM, DM);
   Application.CreateForm(TFrmPrincipale, FrmPrincipale);
-  Application.CreateForm(TForm1, Form1);
+  Application.CreateForm(TFrmBiard, FrmBiard);
   Application.Run;
 end.
 
